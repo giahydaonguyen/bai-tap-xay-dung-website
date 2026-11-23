@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS b1</title>
+
+    <style>
+        .ga{
+            color: red;
+        }
+        .li{font-size: x-large ; font-weight: bold;
+
+        }
+        .yp{background-color: yellow;}
+       .meo{
+        color: blue;
+       }
+       .nau{background-color: brown;}
+       .xanh{background-color: green;}
+        #uo{
+           color: red;
+        }
+    #ui{
+        font-size: x-large ;color: blue;font-weight: bold;
+    }
+    #gg{
+        color: greenyellow;
+    }
+    </style>
+</head>
+<body>
+    <big><b>Bài 1</b></big>
+    <p style="color: red;">Trường Cao đẳng Công thương Việt Nam</p>
+    <p>Khoa Công nghệ thông tin</p>
+    <p style="color: red;">Công nghệ phần mềm <font style="color: blue;"><i>Hệ thống thông tin</i></font></p>
+    <big><b>Bài 2</b></big>
+<p id="uo">TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG VIỆT NAM</p>
+<P id="ui">KHOA CÔNG  NGHỆ THÔNG TIN</P>
+<P id="gg">ỨNG DỤNG PHẦN MỀM</P>
+    <big><b>Bài 3</b></big>
+    <div class="ga">
+        <p>TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG VIỆT NAM</p>
+        <p class="li">KHOA CÔNG NGHỆ THÔNG TIN</p>
+        <p>ỨNG DỤNG PHẦN MỀM</p>
+    </div>
+    <big><b>Bài 4</b></big>
+    <p style="color: green;font-size: xx-large;font-weight: bold;">Mùa Xuân Nho Nhỏ</p>
+    <p style="color: brown;font-size: x-large;font-weight: bold;">Trái tim cho em</p>
+    <div class="meo">
+        <p>Xuân Hạ Thu Đông</p>
+        <p><font class="yp">Câu chuyện của mùa Đông.</font> Nếu là hoa tôi sẽ là hoa Hướng Dương <font class="yp">Nếu là Người tôi sẽ chết cho quê hương</font></p>
+    </div>
+    <big><b>Bài 5</b></big>
+    <p style="text-align: center; width: 50%; font-weight: bold">MẸ!</p>
+    <div style="background-color: gray; width: 50%; text-align: center;">
+        <font style="text-align: center; color: aliceblue;">
+            <p>Mẹ là cả một trời thương</p>
+            <p>Mẹ là một thiên đường trần gian</p>
+            <p><font class="nau">Công ơn cha mẹ tựa biển trời</font></p>
+            <p>Làm sao báo hiếu hỡi người ơi?</p>
+            <p>Nếu chưa báo hiếu đừng bất hiếu</p>
+            <p>Bất hiếu làm ta khổ muôn đời</p>
+            <p><font class="nau">Một đời</font> vốn liếng mẹ trao</p>
+            <p>Mẹ cho tất cả <font class="xanh">mẹ nào giữ riêng</font></p>
+            <p>Mẹ hiền như một bà tiên</p>
+            <p>Mẹ theo con suốt hành trình con đi</p>
+        </font>
+    </div>
+</body>
+</html>
