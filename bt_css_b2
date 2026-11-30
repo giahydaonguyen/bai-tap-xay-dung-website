@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css_b2</title>
+</head>
+<body>
+    <h3><b>Bài 1</b></h3>
+    <div style="background-color:#f0f8ff; width: 400px; color: #1e3a8a;padding: 16px; margin-top: 20px ;margin-bottom: 20px;margin: auto;">
+<p style="text-align: center;">TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG VIỆT NAM</p>
+    </div>
+    <h3><b>Bài 2</b></h3>
+    <div style="width: 300px;padding: 20px;border-top:4px solid #ef4444 ;border-left:4px solid #22c55e;border-right: none;border-bottom: none;border-top-right-radius:12px;border-bottom-left-radius:12px">
+    </div>
+    <h3><b>Bài 3</b></h3>
+<div style="padding: 10px 24px; border: 1px solid #cbd5e1 ;border-radius: 6px;margin-right: 12px;width: fit-content;">
+    <button>Lưu lại</button> <button>Hủy bỏ</button></div>
+    <h3><b>Bài 4</b></h3>
+<div style="background-color:#fef08a ;border: 2px solid #eab308;padding: 25px;margin-bottom: 30px ">
+<div style="background-color:#fef08a ;border: 2px solid #eab308;padding: 25px">
+    <p align="center"><b>DIV</b></p>
+</div>
+</div>
+<h3><b>Bài 5</b></h3>
+<P style="padding: 10px 20px 30px 40px;margin: 15px 0 25px 10px; border: 2px dashed #64748b;"></P>
+<h3><b>Bài 6</b></h3>
+<div style="width: 100px; height: 100px;padding: 5px;border:3px solid #ec4899 ;border-radius: 50%;margin: 18px;"></div>
+</body>
+</html>
